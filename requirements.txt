@@ -1,0 +1,10 @@
+aiogram==3.13.1
+aiohttp
+apscheduler
+asyncpg
+sqlalchemy
+pydantic-settings
+python-dotenv
+google-api-python-client
+twitchAPI
+redis
